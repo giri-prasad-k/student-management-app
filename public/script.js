@@ -34,7 +34,7 @@ studentForm.addEventListener("submit", async function (event) {
             throw new Error(result.message || "Registration failed");
         }
 
-        message.textContent = "Registration Successful! Student ID: " + result.studentId;
+        message.textContent = result.message || "Registration Successful!";
         message.className = "success";
 
         studentForm.reset();
