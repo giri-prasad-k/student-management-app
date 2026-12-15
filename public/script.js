@@ -15,7 +15,7 @@ studentForm.addEventListener("submit", async function (event) {
         course: document.getElementById("course").value
     };
 
-    message.textContent = "Registering student...";
+    message.textContent = result.message || "Registration Successful!";
     message.className = "";
 
     try {
